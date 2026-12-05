@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ayushpatel2021.github.io/bold-bloom-press/sitemap.xml
